@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # Harshith B — Aero White Portfolio
+=======
+# Harshith B —
+>>>>>>> 83bc3710ecb56a94b43a48c04fdacb8e8878988f
 
 An **AI Engineer × Motorsports** full-stack portfolio built with **FastAPI**, **React (Vite)**, **Tailwind CSS**, and **Framer Motion**.
 
