@@ -1,39 +1,109 @@
-<<<<<<< HEAD
-# Harshith B — Aero White Portfolio
-=======
-# Harshith B —
->>>>>>> 83bc3710ecb56a94b43a48c04fdacb8e8878988f
+# Harshith B. | AI Engineer & Full-Stack Developer
 
-An **AI Engineer × Motorsports** full-stack portfolio built with **FastAPI**, **React (Vite)**, **Tailwind CSS**, and **Framer Motion**.
+<p align="center">
+  <a href="https://harshith-b-portfolio.vercel.app/">
+    <strong>🌐 View Live Portfolio</strong>
+  </a>
+</p>
 
-## Highlights
-- **Pure Aero White aesthetic** with architectural drafting hairlines, editorial serif/mono typography, and restrained racing-red (`#E10600`) telemetry accents.
-- **Seamless 4-side faded portrait** — cream background and corner mark cleanly removed and feathered on all four edges so there is zero visible box.
-- **Interactive Track Sectors (`S1`–`S3`)** for flagship projects (*Multimodal GenAI RAG Platform*, *ICR — Intelligent Capture & RPA*, and *Order Routing API*) with expandable pipeline blueprints.
-- **The Paddock (Off-Track)** interactive circuit & telemetry wave switcher connecting **Go-Karting**, **Bike Riding**, **Formula 1**, and **MotoGP** to engineering craft.
-- **Pit Wall AI Terminal** (`POST /api/ask`) to interactively query Harshith's resume.
-- **Privacy-first contact** — Gmail (`harshithb238@gmail.com`) only, **no phone number** exposed anywhere.
+An AI Engineer and Full-Stack Developer portfolio showcasing projects, technical expertise, professional experience, and interests in AI, software engineering, and motorsports.
 
-## Project Structure
-- `backend/` — FastAPI app (`app/main.py`, `app/data.py`, `app/models.py`)
-- `frontend/` — React + Vite + Tailwind CSS + Framer Motion UI
+**Live Website:** https://harshith-b-portfolio.vercel.app/
 
-## Run Locally
+## 🚀 About the Project
 
-### 1. Run Backend (FastAPI)
-```powershell
+A modern, interactive portfolio designed around a minimal Aero White aesthetic, combining clean typography, subtle racing-inspired details, and smooth animations.
+
+## ✨ Features
+
+- **Modern UI:** Minimal Aero White design with clean layouts and motorsport-inspired accents.
+- **Interactive Project Showcase:** Dedicated track sectors featuring flagship projects and their technical workflows.
+- **AI-Powered Portfolio Assistant:** Interactive AI terminal that answers questions about my background, skills, and projects.
+- **Motorsports Section:** An interactive experience showcasing interests in Formula 1, MotoGP, go-karting, and bike riding.
+- **Responsive Design:** Optimized for desktop and mobile devices.
+- **Privacy-Focused Contact:** Professional contact information without publicly exposing a phone number.
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, Vite |
+| Styling | Tailwind CSS |
+| Animations | Framer Motion |
+| Backend | Python, FastAPI |
+| API | REST API |
+
+## 📂 Project Structure
+
+```text
+HPF/
+├── backend/
+│   └── app/
+│       ├── main.py
+│       ├── data.py
+│       └── models.py
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── data/
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+```
+
+## 💻 Run Locally
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Harshith-b/Harshith-b.git
+cd Harshith-b
+```
+
+### 2. Start the Backend
+
+```bash
 cd backend
+pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
 ```
-Interactive API docs: http://127.0.0.1:8000/docs
 
-### 2. Run Frontend (Vite + React)
-In a second terminal:
-```powershell
+Backend API documentation: http://127.0.0.1:8000/docs
+
+### 3. Start the Frontend
+
+Open a new terminal:
+
+```bash
 cd frontend
+npm install
 npm run dev
 ```
-Open: http://localhost:5173
 
-### 3. Single-Server Production Mode
-After building the frontend (`cd frontend && npm run build`), FastAPI automatically serves the compiled SPA directly at http://127.0.0.1:8000.
+Frontend: http://localhost:5173
+
+## 🌐 Deployment
+
+The frontend is deployed using **Vercel**, with automatic deployments triggered by updates pushed to the connected GitHub repository.
+
+**Live Portfolio:** https://harshith-b-portfolio.vercel.app/
+
+## 📬 Contact
+
+**Harshith B.**
+
+- Email: harshithb238@gmail.com
+- GitHub: https://github.com/Harshith-b
+- Portfolio: https://harshith-b-portfolio.vercel.app/
+
+---
+
+<p align="center">
+  Built with passion for engineering, AI, and motorsports.
+</p>
