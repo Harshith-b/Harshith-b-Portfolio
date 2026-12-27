@@ -41,9 +41,10 @@ const TELEMETRY_TRACES = {
   },
 }
 
-// Custom minimalist closed circuit SVG path (inspired by classic high-speed European layouts)
+// Actual Buddh International Circuit (Greater Noida, India — 5.125 km, 16 turns)
+// Derived from Wikimedia Commons vector layout (Buddh_Circuit.svg)
 const CIRCUIT_PATH =
-  'M 65 155 L 205 155 C 242 155 256 135 245 108 L 228 74 C 218 52 238 34 268 42 L 328 58 C 362 67 368 106 338 122 L 310 137 C 288 149 294 178 322 182 L 348 186 C 370 190 364 216 335 216 L 98 216 C 58 216 38 188 65 155 Z'
+  'M 253.6 160.7 L 317.0 154.6 L 319.3 157.4 L 318.6 167.7 L 319.0 175.9 L 319.9 179.3 L 322.0 183.4 L 325.0 187.6 L 331.0 193.5 L 337.8 198.7 L 345.2 202.3 L 364.1 209.0 L 365.5 210.5 L 365.7 213.3 L 363.3 216.2 L 101.8 224.0 L 95.8 223.4 L 93.9 222.0 L 92.5 219.8 L 92.2 216.0 L 93.4 213.5 L 146.0 158.8 L 167.2 135.9 L 170.5 131.1 L 171.2 128.5 L 171.1 125.3 L 170.3 122.7 L 164.7 112.2 L 161.7 107.9 L 160.0 106.9 L 156.3 106.0 L 149.3 108.6 L 146.4 108.6 L 116.7 98.5 L 113.7 96.0 L 112.5 94.1 L 109.2 82.8 L 107.6 81.0 L 104.8 79.4 L 56.7 65.2 L 53.2 63.6 L 49.5 61.0 L 46.4 57.2 L 45.0 53.2 L 44.3 50.2 L 44.5 45.2 L 45.4 41.3 L 47.0 38.4 L 49.4 35.5 L 58.1 29.5 L 66.4 26.6 L 74.6 26.0 L 78.1 26.4 L 81.5 27.8 L 84.1 30.1 L 95.3 51.9 L 124.0 80.5 L 127.0 82.3 L 133.9 83.6 L 138.2 82.7 L 154.2 74.9 L 202.7 91.3 L 206.3 93.4 L 208.2 95.6 L 209.6 99.1 L 209.7 106.0 L 208.2 108.9 L 160.5 159.5 L 159.7 162.3 L 160.1 164.8 L 162.8 168.1 L 165.1 169.1 L 169.7 169.3 L 253.6 160.7 Z'
 
 export default function Paddock({ paddock }) {
   const [activeCode, setActiveCode] = useState(paddock.disciplines[0].code)
@@ -112,7 +113,7 @@ export default function Paddock({ paddock }) {
           <div className="lg:col-span-5 bg-white rounded-3xl border border-black/[0.07] p-7 flex flex-col justify-between">
             <div className="flex items-center justify-between">
               <span className="font-mono text-[10px] tracking-[0.2em] uppercase text-[#666d7a]">
-                Circuit Schematic // S1 · S2 · S3
+                Buddh International Circuit // IND
               </span>
               <span className="inline-flex items-center gap-1.5 font-mono text-[9.5px] tracking-[0.16em] text-[#E10600]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#E10600] telemetry-dot" />
@@ -121,14 +122,14 @@ export default function Paddock({ paddock }) {
             </div>
 
             <div className="my-6">
-              <svg viewBox="0 0 410 250" className="w-full h-auto overflow-visible" aria-label="Interactive racing line schematic">
+              <svg viewBox="0 0 410 250" className="w-full h-auto overflow-visible" aria-label="Buddh International Circuit interactive layout">
                 {/* Faint track bed */}
                 <path
                   d={CIRCUIT_PATH}
                   fill="none"
                   stroke="#0c0d10"
                   strokeOpacity="0.08"
-                  strokeWidth="14"
+                  strokeWidth="12"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
@@ -140,37 +141,39 @@ export default function Paddock({ paddock }) {
                   stroke="#0c0d10"
                   strokeOpacity="0.65"
                   strokeWidth="1.5"
+                  strokeLinejoin="round"
                 />
-                {/* Sector highlights */}
+                {/* Sector highlight tracing real 1107.7px circuit length */}
                 <path
                   d={CIRCUIT_PATH}
                   fill="none"
                   stroke="#E10600"
                   strokeWidth="2.5"
-                  strokeDasharray="165 900"
+                  strokeDasharray="175 933"
                   strokeLinecap="round"
+                  strokeLinejoin="round"
                 >
                   <animate
                     attributeName="stroke-dashoffset"
                     from="0"
-                    to="-1065"
+                    to="-1108"
                     dur="7s"
                     repeatCount="indefinite"
                   />
                 </path>
 
-                {/* Start / Finish checkered marker */}
-                <line x1="120" y1="145" x2="120" y2="165" stroke="#E10600" strokeWidth="2.5" />
-                <text x="112" y="138" className="fill-[#666d7a] font-mono text-[9px]" letterSpacing="0.16em">
+                {/* Start / Finish marker on the main straight */}
+                <line x1="253.6" y1="151.5" x2="253.6" y2="170" stroke="#E10600" strokeWidth="2.5" />
+                <text x="245" y="144" className="fill-[#666d7a] font-mono text-[9px]" letterSpacing="0.16em">
                   S/F
                 </text>
-                <text x="276" y="34" className="fill-[#666d7a] font-mono text-[9px]" letterSpacing="0.16em">
+                <text x="342" y="182" className="fill-[#666d7a] font-mono text-[9px]" letterSpacing="0.16em">
                   S1
                 </text>
-                <text x="355" y="164" className="fill-[#666d7a] font-mono text-[9px]" letterSpacing="0.16em">
+                <text x="64" y="226" className="fill-[#666d7a] font-mono text-[9px]" letterSpacing="0.16em">
                   S2
                 </text>
-                <text x="195" y="236" className="fill-[#666d7a] font-mono text-[9px]" letterSpacing="0.16em">
+                <text x="58" y="15" className="fill-[#666d7a] font-mono text-[9px]" letterSpacing="0.16em">
                   S3
                 </text>
 
